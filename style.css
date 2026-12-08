@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: #f4f6f9;
+  color: #1f2937;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Panel Kiri */
+.sidebar {
+  width: 370px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header h1 {
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.header p {
+  font-size: 0.85rem;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+.card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.card h2 {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.card h3 {
+  font-size: 0.85rem;
+  margin: 10px 0 6px;
+  color: #374151;
+}
+
+.hint {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Tombol */
+.btn-row {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 9px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  flex: 1;
+}
+
+.btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.btn:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.btn-primary { background: #2563eb; color: #fff; }
+.btn-success { background: #059669; color: #fff; }
+.btn-secondary { background: #4b5563; color: #fff; }
+.btn-danger { background: #dc2626; color: #fff; }
+
+/* Daftar Titik */
+.point-list, .segment-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.point-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.84rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 6px;
+}
+
+.badge-start { background: #f59e0b; }
+.badge-dest { background: #ec4899; }
+
+.btn-del {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+/* Hasil */
+.status-msg {
+  font-size: 0.8rem;
+  color: #2563eb;
+  margin-top: 8px;
+  min-height: 16px;
+}
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.total-box strong {
+  font-size: 1.15rem;
+  color: #1d4ed8;
+}
+
+.visit-order {
+  font-size: 0.84rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px;
+  line-height: 1.5;
+}
+
+.segment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-left: 4px solid #2563eb;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 0.82rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Peta */
+#map {
+  flex: 1;
+  height: 100%;
+}
+
+/* Marker Kustom di Peta */
+.custom-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.marker-start { background: #f59e0b; }
+.marker-dest { background: #ec4899; }

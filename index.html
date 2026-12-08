@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigasi Multi-Tujuan — SDA</title>
+
+  <!-- Pustaka Peta Leaflet (Gratis, berbasis OpenStreetMap) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Panel Kiri: Kontrol & Hasil -->
+    <aside class="sidebar">
+      <header class="header">
+        <h1>Navigasi Multi-Tujuan</h1>
+        <p>Klik peta untuk menentukan <strong>1 Titik Awal</strong> dan beberapa <strong>Titik Tujuan</strong>.</p>
+      </header>
+
+      <!-- Tombol Aksi Cepat -->
+      <section class="card">
+        <div class="btn-row">
+          <button id="btn-demo" class="btn btn-secondary">Muat Contoh Lokasi</button>
+          <button id="btn-reset" class="btn btn-danger">Reset Peta</button>
+        </div>
+      </section>
+
+      <!-- Daftar Titik yang Dipilih -->
+      <section class="card">
+        <h2>Daftar Titik (<span id="point-count">0</span>)</h2>
+        <p id="empty-hint" class="hint">Belum ada titik. Klik lokasi mana saja di peta untuk memulai.</p>
+        <ul id="point-list" class="point-list"></ul>
+      </section>
+
+      <!-- Pilihan Mode Algoritma -->
+      <section class="card">
+        <h2>Pilih Mode Rute</h2>
+        <div class="btn-col">
+          <button id="btn-sequential" class="btn btn-primary" disabled>
+            1. Sesuai Urutan (Sequential)
+          </button>
+          <button id="btn-greedy" class="btn btn-success" disabled>
+            2. Otomatis (Greedy / Nearest Neighbor)
+          </button>
+        </div>
+        <p id="status-msg" class="status-msg"></p>
+      </section>
+
+      <!-- Hasil Perhitungan Rute -->
+      <section id="result-card" class="card hidden">
+        <h2 id="result-title">Hasil Rute</h2>
+        <div class="total-box">
+          <span>Jarak Total</span>
+          <strong id="total-distance">0 km</strong>
+        </div>
+
+        <h3>Urutan Kunjungan</h3>
+        <div id="visit-order" class="visit-order"></div>
+
+        <h3>Jarak Tiap Ruas</h3>
+        <ul id="segment-list" class="segment-list"></ul>
+      </section>
+    </aside>
+
+    <!-- Panel Kanan: Peta Interaktif -->
+    <main id="map"></main>
+  </div>
+
+  <!-- Script Peta, Algoritma, dan Pengendali Utama -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="algorithms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
