@@ -3,7 +3,7 @@
 Proyek Akhir Mata Kuliah **Struktur Data dan Analisa Algoritma**.  
 Aplikasi web navigasi multi-tujuan (serupa fitur *multi-stop* pada Grab atau Gojek) yang memungkinkan pengguna memilih satu titik awal dan beberapa titik tujuan di peta, lalu menampilkan perbandingan rute berdasarkan urutan input pengguna dan algoritma *Greedy*.
 
-**Live Demo:** https://agungsatyawikananda.github.io/FPStrukdat/
+**Simulasi Video:** https://agungsatyawikananda.github.io/FPStrukdat/
 
 ---
 
