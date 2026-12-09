@@ -8,7 +8,7 @@ Aplikasi web navigasi multi-tujuan (serupa fitur *multi-stop* pada Grab atau Goj
 ---
 
 ## Tampilan Aplikasi Web
-![Uploading Screenshot 2026-12-09 210000.png…]()
+<img width="1917" height="990" alt="Screenshot 2026-12-09 210000" src="https://github.com/user-attachments/assets/87516b4d-c5a4-49bd-b43c-fbe03aa7e5cb" />
 
 
 
